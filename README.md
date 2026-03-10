@@ -34,15 +34,15 @@ docker-compose down
 
 ### Flask Mock Server (Port 5000)
 
-GET : `/api/health` -> Health check 
-GET : `/api/customers` -> Paginated customer list 
+GET : `/api/health` -> Health check,
+GET : `/api/customers` -> Paginated customer list,
 GET : `/api/customers/{id}` -> Single customer by ID 
 
 ### FastAPI Pipeline Service (Port 8000)
 
-GET  : `/api/health` -> Health check 
-POST : `/api/ingest` -> Trigger data ingestion 
-GET  : `/api/customers` -> Paginated customer list from DB 
+GET  : `/api/health` -> Health check,
+POST : `/api/ingest` -> Trigger data ingestion,
+GET  : `/api/customers` -> Paginated customer list from DB,
 GET  : `/api/customers/{id}` -> Single customer by ID from DB 
 
 ## Usage Examples
